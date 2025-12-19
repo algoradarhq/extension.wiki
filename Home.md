@@ -97,6 +97,23 @@ Only public contest information is used. All contest data is fetched server-side
 
 ---
 
+## Wiki Structure
+
+This wiki is organized into the following pages:
+
+- Architecture  
+  Overall system design and data flow
+- Backend  
+  Vercel API, cron jobs, and data generation
+- Chrome Extension  
+  Background service worker, caching, and popup behavior
+- FAQ  
+  Common questions and troubleshooting
+- Roadmap  
+  Planned features and improvements
+
+---
+
 ## 🛣 Roadmap
 
 ### ✅ Completed
