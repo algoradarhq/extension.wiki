@@ -1,6 +1,5 @@
-# Architecture
-
-This page describes the overall system architecture of AlgoRadar and the reasoning behind key design decisions.
+**Note**: This page describes the system structure.
+For detailed reasoning behind architectural choices, see **Architecture and Design Rationale**.
 
 ---
 
