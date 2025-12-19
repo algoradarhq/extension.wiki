@@ -152,6 +152,13 @@ Please check the repository `README` for setup instructions.
 * **Chrome Web Store:** [https://chromewebstore.google.com/detail/epmfbchmonbfhpmpkbpjlbdgngkilkea](https://chromewebstore.google.com/detail/epmfbchmonbfhpmpkbpjlbdgngkilkea)
 * **Contact:** [https://algo-radar.vercel.app/contact](https://algo-radar.vercel.app/contact)
 
+## Detailed Design Documentation
+
+For a complete explanation of architectural decisions, constraints, and trade-offs, see:
+
+- [Architecture and Design Rationale](https://github.com/nilanshucodes/algoradar-extension/wiki/Home/Architecture-and-Design-Rationale)
+
+
 ---
 
 ## ❤️ Philosophy
